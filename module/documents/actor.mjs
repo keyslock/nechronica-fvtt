@@ -78,7 +78,7 @@ export class NechronicaActor extends Actor {
     };
 
     actor.system.memory = {
-      value: actor.system.memory.value,
+      value: actor.system.memory?.value ?? 0,
       max: 0
     };
 
